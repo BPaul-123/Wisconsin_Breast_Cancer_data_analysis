@@ -1,0 +1,19 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment files (Security)
+.env
+.venv
+env/
+venv/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Data files (optional: if they are too large for GitHub)
+data/*.csv
